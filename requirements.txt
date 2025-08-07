@@ -1,0 +1,3 @@
+pytest>=8.0,<9.0
+pytest-cov       # Para medir cobertura de testes
+pytest-mock      # Integração com mock
