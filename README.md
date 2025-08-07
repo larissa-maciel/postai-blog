@@ -43,7 +43,7 @@ Essas operações refletem a essência de qualquer rede social, garantindo que o
 
 ## 👩‍💻 Desenvolvido por
 
-Eduardo Henrique
-Larissa Maciel
+Eduardo Henrique\
+Larissa Maciel\
 Victor José\
 Disciplina de Testes de Software – 2025
