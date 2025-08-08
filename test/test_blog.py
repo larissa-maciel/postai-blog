@@ -2,7 +2,12 @@ import pytest
 import sqlite3
 import io
 import sys
+import os
 from unittest.mock import MagicMock
+
+
+# Adiciona a pasta src ao caminho de importação
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 
 # Importa as funções que serão testadas
 from blog import (
